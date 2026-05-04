@@ -1,0 +1,6 @@
+@UserSignupAPI_HostAddress = http://localhost:5094
+
+GET {{UserSignupAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

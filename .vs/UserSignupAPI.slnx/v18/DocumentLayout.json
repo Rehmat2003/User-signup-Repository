@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\sevices\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\sevices\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\models\\task item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\models\\task item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\models\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\models\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\usersignupapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\usersignupapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|c:\\users\\sohai\\source\\usersignupapi  repository\\usersignupapi\\migrations\\20260501060742_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E136D0-8A5A-01F8-1F7B-4A8646AE76A4}|UserSignupAPI\\UserSignupAPI.csproj|solutionrelative:usersignupapi\\migrations\\20260501060742_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260501060742_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Migrations\\20260501060742_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Migrations\\20260501060742_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Migrations\\20260501060742_InitialCreate.cs",
+              "RelativeToolTip": "UserSignupAPI\\Migrations\\20260501060742_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T06:07:42.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task Item.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Models\\Task Item.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Models\\Task Item.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Models\\Task Item.cs",
+              "RelativeToolTip": "UserSignupAPI\\Models\\Task Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:14:15.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Sevices\\JwtService.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Sevices\\JwtService.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Sevices\\JwtService.cs",
+              "RelativeToolTip": "UserSignupAPI\\Sevices\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T04:58:54.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Program.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Program.cs",
+              "RelativeToolTip": "UserSignupAPI\\Program.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:11:09.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UserSignupAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:07:44.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "UserSignupAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:11:50.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "UserSignupAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\appsettings.json",
+              "RelativeToolTip": "UserSignupAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T12:09:06.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Models\\AuthDto.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Models\\AuthDto.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Models\\AuthDto.cs",
+              "RelativeToolTip": "UserSignupAPI\\Models\\AuthDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:15:39.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserSignupAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\Models\\User.cs",
+              "RelativeToolTip": "UserSignupAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:57:02.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserSignupAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\UserSignupAPI.csproj",
+              "RelativeDocumentMoniker": "UserSignupAPI\\UserSignupAPI.csproj",
+              "ToolTip": "C:\\Users\\sohai\\source\\UserSignupAPI  Repository\\UserSignupAPI\\UserSignupAPI.csproj",
+              "RelativeToolTip": "UserSignupAPI\\UserSignupAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T11:57:17.596Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
